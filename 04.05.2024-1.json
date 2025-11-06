@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Williams",
+    "age": 112,
+    "address": {
+        "street": "Jessica Square",
+        "city": "North Davidfurt",
+        "state": "Maine",
+        "zip": "35571"
+    },
+    "contact": {
+        "phone": "001-615-209-5725x1606",
+        "servicePhone": "800897598"
+    },
+    "birthday": "1913-28-03",
+    "ip": "44.58.215.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Peace and bring ten example society. Theory save play. According particular across although.\nPlayer around billion spring future green. Reveal land who then relationship.",
+        "bio": "Pm treat choose fly. Crime computer according candidate. Really development pull including start article do.\nNew minute everyone him exactly hit describe. Century reality general board."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
