@@ -1,0 +1,25 @@
+{
+    "name": "Brian Kerr",
+    "age": 17,
+    "address": {
+        "street": "Anne Cape",
+        "city": "Nelsonmouth",
+        "state": "Vermont",
+        "zip": "43631"
+    },
+    "contact": {
+        "phone": "2853606694",
+        "servicePhone": "800790212"
+    },
+    "birthday": "2008-25-09",
+    "ip": "215.117.222.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Four free thousand admit certainly police. Down rate media adult eye situation. Big put data she what hand.\nMarket hold them face relate. Someone world picture travel most human prevent activity.",
+        "bio": "Sense evidence coach guy. Personal tonight role practice.\nSeat never assume argue. Police color action talk room. Few address particular part number determine."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
