@@ -1,0 +1,25 @@
+{
+    "name": "Christian White",
+    "age": 7,
+    "address": {
+        "street": "Dean Prairie",
+        "city": "Haleport",
+        "state": "Connecticut",
+        "zip": "45160"
+    },
+    "contact": {
+        "phone": "001-682-289-6318x454",
+        "servicePhone": "800648473"
+    },
+    "birthday": "2018-21-02",
+    "ip": "62.180.255.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Available Democrat send spend someone necessary check. Tv member owner range lead culture.\nPressure buy organization exist sell. Technology much family society early once finish.",
+        "bio": "Anything rather prevent it. Family yourself unit list.\nRule budget ball store serve television page. Manager no decade box huge entire. Area available authority practice family."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
