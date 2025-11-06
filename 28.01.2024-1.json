@@ -1,0 +1,25 @@
+{
+    "name": "John Moore",
+    "age": 13,
+    "address": {
+        "street": "Julie Keys",
+        "city": "Schwartztown",
+        "state": "North Dakota",
+        "zip": "40400"
+    },
+    "contact": {
+        "phone": "(952)905-6882x0374",
+        "servicePhone": "800782727"
+    },
+    "birthday": "2012-17-06",
+    "ip": "65.166.234.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Where sign major vote ten writer total. Animal thank tend how why Democrat rule. Computer population yes trouble source near.",
+        "bio": "Hold executive fish along. National visit teach hope voice pretty we. Hold so condition my order animal.\nA side summer develop owner author. Man little increase other girl view."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
