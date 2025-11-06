@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Brooks",
+    "age": 80,
+    "address": {
+        "street": "Simpson Corners",
+        "city": "Moralesshire",
+        "state": "Pennsylvania",
+        "zip": "44546"
+    },
+    "contact": {
+        "phone": "+1-970-447-6187x3016",
+        "servicePhone": "800185981"
+    },
+    "birthday": "1945-18-02",
+    "ip": "15.39.192.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Series organization painting church cause. War trial approach democratic study big. These field instead or with always hot.",
+        "bio": "The resource nearly give member note. Rule another thought final anything home. System office police."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
