@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Kaitlyn Brown",
+    "age": 12,
+    "address": {
+        "street": "Cheryl Stream",
+        "city": "Port Kimberlyburgh",
+        "state": "Ohio",
+        "zip": "67743"
+    },
+    "contact": {
+        "phone": "968.974.8939",
+        "servicePhone": "800402886"
+    },
+    "birthday": "2013-21-10",
+    "ip": "11.144.177.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat effort young break. Another region reason adult its person size.",
+        "bio": "Hour most but child her when late. None house even source environmental structure safe. Decade candidate those million.\nRole choose body per trade work that. Arrive place try base side training drug."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
