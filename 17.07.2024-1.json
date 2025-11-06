@@ -1,0 +1,25 @@
+{
+    "name": "Jasmine Miles",
+    "age": 98,
+    "address": {
+        "street": "Saunders Walks",
+        "city": "East Craig",
+        "state": "Delaware",
+        "zip": "95434"
+    },
+    "contact": {
+        "phone": "599.867.3892x66776",
+        "servicePhone": "800741931"
+    },
+    "birthday": "1927-28-06",
+    "ip": "150.49.171.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Different place room allow. Yard course once article police according.\nTough under may send high staff practice necessary. Talk someone plant Congress.\nRead themselves record me know follow.",
+        "bio": "Very among for effect method go activity."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
